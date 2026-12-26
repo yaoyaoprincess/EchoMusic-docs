@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img">
+  <title>晴岚 · 双色清透主题</title>
+  <defs>
+    <clipPath id="tile"><rect width="128" height="128" rx="32"/></clipPath>
+    <linearGradient id="sky" x1="8" y1="1" x2="106" y2="124" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#155acb"/>
+      <stop offset=".4" stop-color="#1c9bf4"/>
+      <stop offset=".76" stop-color="#81eee6"/>
+      <stop offset="1" stop-color="#caffed"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".15" cy=".54" r=".64">
+      <stop stop-color="#80ffe2"/>
+      <stop offset="1" stop-color="#66ffd2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mist" x1="16" y1="46" x2="98" y2="125" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b2ffe6"/>
+      <stop offset=".32" stop-color="#1fe5ad"/>
+      <stop offset=".72" stop-color="#00b6ab"/>
+      <stop offset="1" stop-color="#3074ec"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="111" y1="48" x2="52" y2="142" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a1f9ff"/>
+      <stop offset=".32" stop-color="#3ecaff"/>
+      <stop offset=".72" stop-color="#1e62ee"/>
+      <stop offset="1" stop-color="#2739ce"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".3" y2="1">
+      <stop stop-color="#fff" stop-opacity=".65"/>
+      <stop offset=".6" stop-color="#efffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#235cca" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="57" x2="73" y1="43" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset=".55" stop-color="#f9ffff"/>
+      <stop offset="1" stop-color="#d7fbff"/>
+    </linearGradient>
+    <radialGradient id="daybreak">
+      <stop stop-color="#fffff4" stop-opacity=".88"/>
+      <stop offset=".4" stop-color="#e6ffff" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#ddfff6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shade" x="-40%" y="-35%" width="180%" height="190%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#064598" flood-opacity=".26"/>
+    </filter>
+    <path id="wave" d="M-2 102C54 105 82 42 131 49V130H-2Z"/>
+  </defs>
+  <g clip-path="url(#tile)">
+    <path fill="url(#sky)" d="M0 0H128V128H0z"/>
+    <path fill="url(#light)" d="M0 0H128V128H0z"/>
+    <circle fill="url(#daybreak)" cx="32" cy="32" r="35"/>
+    <circle cx="32" cy="32" r="10" fill="#fff"/>
+    <path d="M-2 69C31 41 51 77 84 52C99 41 119 26 132 29V132H-2Z" fill="#e4fcff" opacity=".3"/>
+    <path d="M-2 69C22 46 38 46 69 76S117 100 132 93V130H-2Z"
+          fill="url(#mist)" stroke="#fff" stroke-opacity=".52"/>
+    <use href="#wave" fill="url(#ridge)" fill-opacity=".8"/>
+    <path fill="url(#silk)" filter="url(#shade)"
+          d="M97 21C101 18 105 20 104 25C98 49 77 39 72 51L66 85
+             C64 97 52 105 39 105C28 105 21 98 23 89C25 78 37 72 53 72L59 38C62 21 83 30 97 21Z"/>
+    <use href="#wave" fill="url(#ridge)" fill-opacity=".18"
+         stroke="#e4ffff" stroke-opacity=".64" stroke-width="1.2"/>
+    <rect x=".6" y=".6" width="126.8" height="126.8" rx="31.4" fill="none" stroke="url(#rim)" stroke-width="1.2"/>
+  </g>
+</svg>
