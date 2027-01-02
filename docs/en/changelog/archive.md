@@ -5,7 +5,13 @@ sidebar: false
 
 # Changelog Archive
 
-Historical release notes for 2.2.9 and earlier. For recent versions, see the [Changelog](/en/changelog/).
+Historical release notes for 2.3.0 and earlier. For recent versions, see the [Changelog](/en/changelog/).
+
+## [2.3.0] - 2026-08-11
+
+### Fixed
+
+- Fixed an issue where repeatedly clicking "Play All" could trigger duplicate loading and freeze playback
 
 ## [2.2.9] - 2026-08-11
 
